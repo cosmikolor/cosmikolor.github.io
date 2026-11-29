@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shining Wang — Hardware Engineer</title>
+  <meta name="description" content="Shining Wang — hardware engineer and Columbia EE student specializing in PCB design and sensing for autonomous systems.">
+  <meta property="og:title" content="Shining Wang — Hardware Engineer">
+  <meta property="og:description" content="PCB design, mmWave sensing and autonomy. Columbia SEAS '29.">
+  <meta property="og:image" content="img/radar-studio.jpg">
+  <meta name="theme-color" content="#f5f5f1">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Martian+Mono:wght@300;400;500;600&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    document.documentElement.classList.add('js');
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="nav__mark" href="#top" aria-label="Shining Wang — back to top">
+        <img class="nav__logo" src="img/persona.png" alt="" width="42" height="42">
+        <span class="nav__name">Shining Wang</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li class="hide-sm"><a href="#comics">Comics</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7a5 5 0 0 1 0 10z" fill="currentColor"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <svg class="doodle doodle--hero" viewBox="0 0 1400 520" aria-hidden="true">
+        <path class="doodle__path" data-loopy="-40,470,1440,90,9,42,-90"/>
+      </svg>
+
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="badge"><span class="pulse" aria-hidden="true"></span>Open to hardware engineering roles</p>
+          <h1 class="hero__title">
+            Shining<br>Wang<span class="hero__dot">.</span>
+            <svg class="doodle doodle--spark" viewBox="0 0 48 48" aria-hidden="true">
+              <path class="doodle__path" pathLength="1" d="M24 4c1.5 10 4 13.5 15 16-11 2.5-13.5 6-15 16-1.5-10-4-13.5-15-16 11-2.5 13.5-6 15-16z"/>
+              <path class="doodle__path" pathLength="1" d="M40 34c.6 3.5 1.6 4.6 5 5.4-3.4.8-4.4 1.9-5 5.4-.6-3.5-1.6-4.6-5-5.4 3.4-.8 4.4-1.9 5-5.4z"/>
+            </svg>
+          </h1>
+          <p class="hero__role">Hardware Engineer · EE @ Columbia SEAS '29</p>
+          <p class="hero__lede">
+            I specialize in <mark>PCB design</mark> and <mark>sensing for autonomous systems</mark> —
+            from 4-layer boards and 77&nbsp;GHz mmWave radar to the localization stacks that let
+            drones and boats find their way.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="#work">See my work <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="https://www.linkedin.com/in/shining-wang-015459281/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" href="mailto:shiningwang06@gmail.com">Say hi</a>
+          </div>
+        </div>
+
+        <!-- "If I were a board" — a PCB-viewer card mapping my skill areas -->
+        <figure class="hero__fig">
+          <div class="note note--board" aria-hidden="true">
+            <span>if I were a board</span>
+            <svg viewBox="0 0 70 60"><path class="doodle__path" pathLength="1" d="M6 6c22 2 40 14 46 40"/><path class="doodle__path" pathLength="1" d="M42 38l10 10 6-13"/></svg>
+          </div>
+          <div class="viewer">
+            <div class="viewer__head">
+              <span>SW-29 · Top layer</span>
+              <span class="viewer__live"><span class="pulse" aria-hidden="true"></span>Powered</span>
+            </div>
+            <svg class="pcb" viewBox="0 0 600 360" role="img" aria-labelledby="pcb-t">
+              <title id="pcb-t">A circuit board diagram: a central chip labelled SW connects to four blocks — PCB design, bring-up, sensing, and autonomy — plus a radar antenna and a power regulator.</title>
+              <defs>
+                <pattern id="pcb-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" class="pcb__dot"/></pattern>
+              </defs>
+              <rect class="pcb__board" x="14" y="14" width="572" height="332" rx="18"/>
+              <rect x="14" y="14" width="572" height="332" rx="18" fill="url(#pcb-dots)"/>
+              <g class="pcb__holes">
+                <circle cx="40" cy="40" r="9"/><circle cx="560" cy="40" r="9"/><circle cx="40" cy="320" r="9"/><circle cx="560" cy="320" r="9"/>
+              </g>
+
+              <!-- copper traces -->
+              <g class="pcb__traces">
+                <g class="tr tr--pcb"><path d="M235 128H222L194 100H180"/><path d="M235 140H216L194 118H180"/></g>
+                <g class="tr tr--bring"><path d="M235 220H216L194 242H180"/><path d="M235 232H222L194 260H180"/></g>
+                <g class="tr tr--sense"><path d="M365 128H378L406 100H420"/><path d="M365 140H384L406 118H420"/></g>
+                <g class="tr tr--auto"><path d="M365 220H384L406 242H420"/><path d="M365 232H378L406 260H420"/></g>
+                <g class="tr tr--rf"><path d="M292 115V62"/><path d="M308 115V62"/></g>
+                <g class="tr tr--pwr"><path d="M300 245V284"/></g>
+              </g>
+              <!-- signal pulses -->
+              <g class="pcb__pulses" aria-hidden="true">
+                <path class="p1" pathLength="100" d="M235 128H222L194 100H180"/>
+                <path class="p2" pathLength="100" d="M235 232H222L194 260H180"/>
+                <path class="p3" pathLength="100" d="M365 140H384L406 118H420"/>
+                <path class="p4" pathLength="100" d="M365 220H384L406 242H420"/>
+                <path class="p5" pathLength="100" d="M292 115V62"/>
+                <path class="p6" pathLength="100" d="M300 284V245"/>
+              </g>
+              <g class="pcb__vias">
+                <circle cx="210" cy="180" r="4.5"/><circle cx="390" cy="180" r="4.5"/><circle cx="250" cy="290" r="4.5"/><circle cx="350" cy="290" r="4.5"/><circle cx="240" cy="70" r="4.5"/><circle cx="360" cy="70" r="4.5"/>
+              </g>
+
+              <!-- 77 GHz patch antenna array -->
+              <g class="pcb__ant">
+                <rect x="262" y="38" width="16" height="16" rx="2"/><rect x="284" y="38" width="16" height="16" rx="2"/><rect x="306" y="38" width="16" height="16" rx="2"/><rect x="328" y="38" width="16" height="16" rx="2"/>
+                <text x="352" y="51" class="pcb__sub">ANT · 77 GHz</text>
+              </g>
+
+              <!-- center chip -->
+              <g class="pcb__chip">
+                <g class="pcb__pins">
+                  <rect x="245" y="107" width="6" height="8"/><rect x="261" y="107" width="6" height="8"/><rect x="277" y="107" width="6" height="8"/><rect x="317" y="107" width="6" height="8"/><rect x="333" y="107" width="6" height="8"/><rect x="349" y="107" width="6" height="8"/>
+                  <rect x="245" y="245" width="6" height="8"/><rect x="261" y="245" width="6" height="8"/><rect x="277" y="245" width="6" height="8"/><rect x="317" y="245" width="6" height="8"/><rect x="333" y="245" width="6" height="8"/><rect x="349" y="245" width="6" height="8"/>
+                  <rect x="227" y="160" width="8" height="6"/><rect x="227" y="176" width="8" height="6"/><rect x="227" y="192" width="8" height="6"/>
+                  <rect x="365" y="160" width="8" height="6"/><rect x="365" y="176" width="8" height="6"/><rect x="365" y="192" width="8" height="6"/>
+                </g>
+                <rect class="pcb__die" x="235" y="115" width="130" height="130" rx="10"/>
+                <circle class="pcb__pin1" cx="250" cy="130" r="3.5"/>
+                <text x="300" y="186" class="pcb__chiplabel" text-anchor="middle">SW</text>
+                <text x="300" y="210" class="pcb__chipsub" text-anchor="middle">HW ENG · 2029</text>
+              </g>
+
+              <!-- power regulator -->
+              <g class="pcb__ldo">
+                <rect x="262" y="284" width="76" height="28" rx="4"/>
+                <text x="300" y="302" text-anchor="middle" class="pcb__sub pcb__sub--strong">3V3 LDO</text>
+              </g>
+
+              <!-- skill blocks -->
+              <g class="blk blk--pcb"><rect x="50" y="78" width="130" height="62" rx="8"/><text x="64" y="104" class="pcb__label">PCB DESIGN</text><text x="64" y="124" class="pcb__sub">KiCad · Altium</text></g>
+              <g class="blk blk--bring"><rect x="50" y="220" width="130" height="62" rx="8"/><text x="64" y="246" class="pcb__label">BRING-UP</text><text x="64" y="266" class="pcb__sub">scope · rework</text></g>
+              <g class="blk blk--sense"><rect x="420" y="78" width="130" height="62" rx="8"/><text x="434" y="104" class="pcb__label">SENSING</text><text x="434" y="124" class="pcb__sub">mmWave · LiDAR</text></g>
+              <g class="blk blk--auto"><rect x="420" y="220" width="130" height="62" rx="8"/><text x="434" y="246" class="pcb__label">AUTONOMY</text><text x="434" y="266" class="pcb__sub">ROS 2 · PX4</text></g>
+
+              <text x="40" y="340" class="pcb__silk">SHINING WANG · REV 2026</text>
+            </svg>
+            <div class="viewer__foot">
+              <span>4 layers</span>
+              <span>DRC <b>✓</b> 0 errors</span>
+              <span>Ready for bring-up</span>
+            </div>
+          </div>
+          <dl class="hero__now">
+            <div><dt>Now</dt><dd>Hardware Eng. Intern @ BotBlox</dd></div>
+            <div><dt>Also</dt><dd>Student Researcher @ Columbia MPLab</dd></div>
+            <div><dt>Based</dt><dd>New York / New Jersey</dd></div>
+          </dl>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="ticker" aria-label="Recognition">
+          <li><span class="ticker__k">Top 5</span>Stanford DroneHacks 2026</li>
+          <li><span class="ticker__k">1st Overall</span>MakeCU Hardware Hackathon 2025</li>
+          <li><span class="ticker__k">Published</span>IEEE Xplore · MIT URTC 2024</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SELECTED WORK ================= -->
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num">01</p>
+          <h2 id="work-h">Selected work</h2>
+          <p class="section__note">Hardware, sensing &amp; autonomy</p>
+          <div class="note note--work" aria-hidden="true">
+            <span class="hint-hover">hover for the run-down, click for photos</span>
+            <span class="hint-touch">tap a project for the full story</span>
+            <svg viewBox="0 0 70 60"><path class="doodle__path" pathLength="1" d="M8 8c-4 20 8 36 40 40"/><path class="doodle__path" pathLength="1" d="M36 38l12 10-13 6"/></svg>
+          </div>
+        </header>
+
+        <!--
+          Each card: cover image + ~30-word summary. Hover shows the full bullets;
+          click (or "Full run-down" on touch) opens a view with every photo + caption.
+          Photos live in the <ul class="gallery"> list — the first one is the cover.
+        -->
+        <div class="cards">
+
+          <!-- 01 · BotBlox radar -->
+          <article class="card" tabindex="0" aria-labelledby="p1-t">
+            <div class="card__media card__media--dark">
+              <img src="img/radar-core.jpg" alt="BotBlox mmWave Core docs landing page showing the red radar module" loading="lazy" width="1400" height="764">
+            </div>
+            <div class="card__body">
+              <p class="meta"><span>BotBlox, Inc.</span><span>2026 — Present</span></p>
+              <h3 class="card__title" id="p1-t">mmWave radar platform</h3>
+              <p class="card__summary">Lead evaluation of BotBlox's 76–81&nbsp;GHz radar platform — validated 180&nbsp;m detection of stationary targets and ~50&nbsp;m on drones in flight, co-built Radar Studio, and wrote all the docs.</p>
+              <ul class="tags"><li>mmWave / FMCW</li><li>TI AWR2944</li><li>Bring-up</li><li>Docs</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>BotBlox · mmWave radar</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Led system-level evaluation of a 76–81&nbsp;GHz mmWave platform on the TI AWR2944 — range, resolution, FOV, detection performance and configuration trade-offs — and wrote, host and maintain all of BotBlox's mmWave docs.</li>
+                <li>Characterized detection across 30+ configurations and 10+ test setups: 180&nbsp;m for zero-Doppler targets, ~50&nbsp;m for a DJI Mini in flight.</li>
+                <li>Led bring-up, firmware flashing and characterization of BotBlox's proprietary stackable 77&nbsp;GHz radar module.</li>
+                <li>Co-developed <strong>mmWave Radar Studio</strong> — live sensor configuration, experimentally informed safeguards that prevent crashes, and real-time visualizations.</li>
+                <li>Benchmarked 5 competing radar platforms and turned the measured gaps into hardware recommendations and firmware/UI priorities — triggering an antenna redesign for greater detection range.</li>
+              </ul>
+              <p class="card__links"><a class="link" href="https://botblox.github.io/mmWaveDocs/" target="_blank" rel="noopener">Read the mmWave docs ↗</a></p>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/radar-core.jpg" data-cap="mmWave Core — BotBlox's stackable 77 GHz radar module, on the docs site I wrote."></li>
+              <li data-src="img/radar-studio.jpg" data-cap="BotBlox mmWave Radar Studio, which I co-developed: live 3D point cloud, range profile and radial-speed views (shown here in synthetic demo mode)."></li>
+              <li data-src="img/radar-docs.jpg" data-cap="A page from the mmWave docs I wrote and maintain — how FMCW radar measures velocity."></li>
+            </ul>
+          </article>
+
+          <!-- 02 · MPLab -->
+          <article class="card" tabindex="0" aria-labelledby="p2-t">
+            <div class="card__media card__media--dark">
+              <img src="img/mplab-pcb.jpg" alt="KiCad layout of a 4-layer MPLab PCB" loading="lazy" width="1400" height="1268">
+            </div>
+            <div class="card__body">
+              <p class="meta"><span>Columbia MPLab</span><span>Oct 2026 — Present</span></p>
+              <h3 class="card__title" id="p2-t">Cryogenic microcontroller PCB</h3>
+              <p class="card__summary">Designing a 4-layer KiCad board to characterize a TI C2000 microcontroller at ~77&nbsp;K — owning the MCU, isolated I/O, debug circuitry and the full layout, from schematic to board.</p>
+              <ul class="tags"><li>KiCad</li><li>TI C2000</li><li>4-layer</li><li>Cryogenic</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>MPLab · Cryo PCB</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Designed a 4-layer PCBA in KiCad to characterize a TI C2000 MCU and its support circuitry at cryogenic temperatures (~77&nbsp;K), from schematic capture through layout.</li>
+                <li>Owned the MCU, isolated I/O, debug/comms circuitry, and the full board layout.</li>
+                <li>Cryo-compatible MCU support: tiered decoupling, RC reset, clock, boot straps, JTAG, 16 PWM outputs, isolated UART.</li>
+                <li>Co-designed the power stage around an ADM7150 low-noise 3.3&nbsp;V LDO with PMOS reverse-polarity protection.</li>
+                <li>Added configurable 0&nbsp;Ω jumpers to compare internal/external regulators, ADC references and clock sources; developing test procedures for cold-start reliability, clock stability and PWM timing across thermal cycles.</li>
+              </ul>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/mplab-pcb.jpg" data-cap="The 4-layer board layout in KiCad."></li>
+            </ul>
+          </article>
+
+          <!-- 03 · DroneHacks -->
+          <article class="card" tabindex="0" aria-labelledby="p3-t">
+            <div class="card__media">
+              <img src="img/dronehacks-drone.jpg" alt="PX4 / Jetson drone on the netted test course" loading="lazy" width="1400" height="1050">
+            </div>
+            <div class="card__body">
+              <p class="meta"><span class="award">Top 5 · Stanford DroneHacks</span><span>Nov 2026</span></p>
+              <h3 class="card__title" id="p3-t">GPS-denied drone navigation</h3>
+              <p class="card__summary">Built ROS&nbsp;2 point-cloud localization for a GPS-denied drone course — median drift cut from 35&nbsp;cm to 2&nbsp;cm in simulation — then led flight testing and debugged crashes from flight logs.</p>
+              <ul class="tags"><li>ROS 2</li><li>PX4</li><li>Jetson</li><li>ICP</li><li>cuVSLAM</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>Stanford DroneHacks · Top 5</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Built a ROS&nbsp;2 localization system: ICP matching of a stereo camera's live point cloud against a 3D course model, correcting the route in flight on top of NVIDIA cuVSLAM visual odometry.</li>
+                <li>Validated it in a custom localization simulator (median drift 35&nbsp;cm → 2&nbsp;cm) and on real sensor data from a walk-through recorder.</li>
+                <li>Led flight testing on a PX4/Jetson drone; diagnosed crashes from 10&nbsp;Hz flight logs, including a cross-domain fault where compute load delayed vision data and triggered EKF2 heading resets.</li>
+                <li>Automated GO/NO-GO pre-flight checks (Bash/Python, Docker) that refuse takeoff when subsystems disagree.</li>
+              </ul>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/dronehacks-drone.jpg" data-cap="Our PX4/Jetson drone on the netted test course, with localization output on the laptop."></li>
+              <li data-src="img/dronehacks-sim.jpg" data-cap="My localization simulator: true pose (white) vs. ICP estimate (green) vs. odometry only (blue)."></li>
+            </ul>
+          </article>
+
+          <!-- 04 · DroneNet -->
+          <article class="card" tabindex="0" aria-labelledby="p4-t">
+            <div class="card__media card__media--dark">
+              <img src="img/dronenet.jpg" alt="Intentionally blurred PCB layout of the DroneNet redesign" loading="lazy" width="1400" height="768">
+              <span class="card__stamp">Pending disclosure</span>
+            </div>
+            <div class="card__body">
+              <p class="meta"><span>BotBlox, Inc.</span><span>Aug 2026</span></p>
+              <h3 class="card__title" id="p4-t">DroneNet board redesign</h3>
+              <p class="card__summary">Relaid out BotBlox's DroneNet as a dense two-board, stackable L-shaped variant for a customer drone — keeping high-speed differential pairs clean and taking the design to manufacture.</p>
+              <ul class="tags"><li>PCB layout</li><li>Signal integrity</li><li>DFM</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>BotBlox · DroneNet</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Full PCB relayout of a custom two-board, stackable, L-shaped variant of the BotBlox DroneNet for customer drone integration.</li>
+                <li>Preserved high-speed differential-pair routing and signal integrity across the two stacking boards.</li>
+                <li>Put every transformer on one side for an extremely dense design — fixing stack height without removing a single component.</li>
+                <li>Advanced the design to manufacture.</li>
+              </ul>
+              <p class="card__fine">Full details pending disclosure permission.</p>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/dronenet.jpg" data-cap="Layout of the stacked, L-shaped DroneNet variant — blurred until disclosure is approved."></li>
+            </ul>
+          </article>
+
+          <!-- 05 · AQUAS -->
+          <article class="card" tabindex="0" aria-labelledby="p5-t">
+            <div class="card__media">
+              <img src="img/aquas-boat.jpg" alt="AQUAS autonomous surface vehicle on the lake in Central Park" loading="lazy" width="1400" height="1050">
+            </div>
+            <div class="card__body">
+              <p class="meta"><span>Columbia Robotics Club · Co-Lead</span><span>Nov 2025 — Present</span></p>
+              <h3 class="card__title" id="p5-t">AQUAS autonomous boat</h3>
+              <p class="card__summary">Co-leading a ~50-person team building an autonomous boat that monitors harmful algal blooms with Lamont-Doherty — running biweekly missions in Central Park and redesigning its sampling payloads.</p>
+              <ul class="tags"><li>BlueOS</li><li>QGroundControl</li><li>ESP32</li><li>Leadership</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>AQUAS · Co-Lead</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Co-lead a ~50-member team building a BlueBoat/BlueOS autonomous surface vehicle for harmful algal bloom monitoring, working with Lamont-Doherty Earth Observatory.</li>
+                <li>Plan and run biweekly autonomous sampling missions in Central Park.</li>
+                <li>Redesigned the water sampler, sensor buoy and dispersal payloads, triggered by custom QGroundControl mission actions.</li>
+                <li>Now leading a redesign from Arduino to a networked ESP32 architecture.</li>
+              </ul>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/aquas-boat.jpg" data-cap="The AQUAS boat on a sampling mission in Central Park."></li>
+              <li data-src="img/aquas-sampler.jpg" data-cap="Inside the water sampler payload: pumps, tubing and sample bottles."></li>
+              <li data-src="img/aquas-lake.jpg" data-cap="Another mission day on the lake in Central Park."></li>
+            </ul>
+          </article>
+
+          <!-- 06 · LiDAR / Spot -->
+          <article class="card" tabindex="0" aria-labelledby="p6-t">
+            <div class="card__media">
+              <img src="img/spot.jpg" alt="Boston Dynamics Spot carrying an Ouster LiDAR payload" loading="lazy" width="992" height="780">
+            </div>
+            <div class="card__body">
+              <p class="meta"><span class="award">IEEE Xplore · MIT URTC</span><span>Summer 2024</span></p>
+              <h3 class="card__title" id="p6-t">LiDAR scan optimization on Spot</h3>
+              <p class="card__summary">Built an ICP SLAM pipeline and two metrics for tuning 3D LiDAR scans on Boston Dynamics' Spot. Published in IEEE Xplore and presented at MIT URTC 2024.</p>
+              <ul class="tags"><li>Open3D</li><li>ICP / SLAM</li><li>PointNet++</li><li>PyTorch</li></ul>
+              <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="card__detail">
+              <p class="meta"><span>NJ Governor's School · Research</span><span>Full run-down</span></p>
+              <ul class="points">
+                <li>Primary contributor on a research project at the 2024 NJ Governor's School of Engineering &amp; Technology.</li>
+                <li>Built a custom ICP-based SLAM pipeline in Python/Open3D for sequential 3D LiDAR point-cloud alignment (Ouster OS1-32 on Spot).</li>
+                <li>Defined and validated two metrics for choosing scan parameters, scored by ICP map reconstruction and PointNet++ classification performance.</li>
+                <li>Published in IEEE Xplore; presented at the 2024 MIT Undergraduate Research Technology Conference.</li>
+              </ul>
+              <p class="card__links"><a class="link" href="https://ieeexplore.ieee.org/document/10937609" target="_blank" rel="noopener">Read the paper ↗</a></p>
+            </div>
+            <ul class="gallery" hidden>
+              <li data-src="img/spot.jpg" data-cap="Spot carrying the Ouster OS1-32 LiDAR."></li>
+              <li data-src="img/lidar-map.jpg" data-cap="ICP-aligned LiDAR map with the robot's path."></li>
+              <li data-src="img/lidar-cloud.jpg" data-cap="3D point cloud of a scanned room."></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- ===== Earlier builds (carousel) ===== -->
+        <div class="carousel" aria-roledescription="carousel" aria-label="Earlier builds">
+          <div class="carousel__head">
+            <h3 class="sub sub--inline">Earlier builds</h3>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous projects">←</button>
+              <button class="carousel__btn" type="button" data-dir="1" aria-label="Next projects">→</button>
+            </div>
+          </div>
+          <div class="carousel__track" tabindex="0">
+
+            <article class="card card--mini" tabindex="0" aria-labelledby="m0-t">
+              <div class="card__media card__media--white"><img src="img/ftc-cad.jpg" alt="CAD model of FTC team 10582's full robot" loading="lazy"></div>
+              <div class="card__body">
+                <p class="meta"><span class="award">Think Award · Semifinalist Captain @ NJ States</span><span>2021 — 2025</span></p>
+                <h4 class="card__title" id="m0-t">FTC Emerald Knights #10582</h4>
+                <p class="card__summary">Captain and head of programming. Built the localization and camera alignment behind an autonomous that made us a semifinalist captain at NJ States.</p>
+                <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__detail">
+                <p class="meta"><span>FTC #10582 · Captain</span><span>Full run-down</span></p>
+                <ul class="points points--tight">
+                  <li>Think Award &amp; Connect Award winner; semifinalist captain at NJ States.</li>
+                  <li>Captain &amp; Head of Programming; personally named a 2024 FTC Dean's List Semifinalist.</li>
+                  <li>Odometry localization and path/motion planning — drive velocity PID and feedforward, with Pedro Pathing and Road Runner.</li>
+                  <li>AprilTag sensing and camera alignment so the robot always knew where it was.</li>
+                  <li>Made the team's entire engineering portfolio, which won the Think Award.</li>
+                </ul>
+              </div>
+              <ul class="gallery" hidden>
+                <li data-src="img/ftc-cad.jpg" data-cap="CAD model of our full competition robot, #10582."></li>
+                <li data-src="img/ftc-vision.jpg" data-cap="Camera vision detecting game pieces for auto-alignment."></li>
+                <li data-src="img/ftc-odometry.jpg" data-cap="The three-wheel odometry math behind our localization, from the engineering portfolio I made."></li>
+              </ul>
+            </article>
+
+            <article class="card card--mini" tabindex="0" aria-labelledby="m1-t">
+              <div class="card__media"><img src="img/dormmate.jpg" alt="DormMate smart doorbell mechanism mounted on a dorm door handle" loading="lazy" width="716" height="564"></div>
+              <div class="card__body">
+                <p class="meta"><span class="award">1st · MakeCU 2025</span><span>Nov 2025</span></p>
+                <h4 class="card__title" id="m1-t">DormMate</h4>
+                <p class="card__summary">A face-detecting smart doorbell that mechanically unlocks dorm doors from the inside. 1st place overall.</p>
+                <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__detail">
+                <p class="meta"><span>DormMate</span><span>Full run-down</span></p>
+                <ul class="points points--tight">
+                  <li>Designed &amp; fabricated all hardware — CAD in Fusion 360, 3D printing &amp; laser cutting.</li>
+                  <li>Face detection with Viam.</li>
+                  <li>Raspberry Pi embedded programming.</li>
+                  <li>Built the app interface, hosted on Firebase.</li>
+                </ul>
+              </div>
+              <ul class="gallery" hidden>
+                <li data-src="img/dormmate.jpg" data-cap="The unlocking mechanism mounted on a dorm door."></li>
+                <li data-src="img/dormmate-app.jpg" data-cap="The web app for approving or denying visitors."></li>
+              </ul>
+            </article>
+
+            <article class="card card--mini" tabindex="0" aria-labelledby="m2-t">
+              <div class="card__media"><img src="img/karacroakie.jpg" alt="Karacroakie app screen with a frog mascot and a pitch accuracy score" loading="lazy" width="806" height="510"></div>
+              <div class="card__body">
+                <p class="meta"><span class="award">1st · PeddieHacks</span><span>Aug 2024</span></p>
+                <h4 class="card__title" id="m2-t">Karacroakie</h4>
+                <p class="card__summary">A frog-themed AI karaoke app that strips vocals into backing tracks and scores your singing. 1st place overall.</p>
+                <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__detail">
+                <p class="meta"><span>Karacroakie</span><span>Full run-down</span></p>
+                <ul class="points points--tight">
+                  <li>TensorFlow in Python, Conda environments.</li>
+                  <li>Spleeter for audio splitting; CREPE for pitch analysis.</li>
+                  <li>Whisper for lyric interpretation.</li>
+                  <li>GUI in Tkinter / customTkinter.</li>
+                </ul>
+              </div>
+              <ul class="gallery" hidden>
+                <li data-src="img/karacroakie.jpg" data-cap="The pitch-accuracy results screen."></li>
+                <li data-src="img/karacroakie-upload.jpg" data-cap="Song upload and recording screen."></li>
+              </ul>
+            </article>
+
+            <article class="card card--mini" tabindex="0" aria-labelledby="m3-t">
+              <div class="card__media"><img src="img/tuner-board.jpg" alt="ESP32 Feather tuner prototype on a breadboard" loading="lazy" width="1050" height="1400"></div>
+              <div class="card__body">
+                <p class="meta"><span>Prototype</span><span>Dec 2023</span></p>
+                <h4 class="card__title" id="m3-t">Harmonic tuner</h4>
+                <p class="card__summary">An instrument tuner that picks out the harmonic tones in a played pitch, using FFTs on an ESP32.</p>
+                <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__detail">
+                <p class="meta"><span>Instrument tuner</span><span>Full run-down</span></p>
+                <ul class="points points--tight">
+                  <li>ESP32 Feather.</li>
+                  <li>Fast Fourier Transforms in CircuitPython.</li>
+                  <li>Soldering &amp; rapid electronics prototyping.</li>
+                </ul>
+              </div>
+              <ul class="gallery" hidden>
+                <li data-src="img/tuner-board.jpg" data-cap="The ESP32 Feather prototype on a breadboard."></li>
+                <li data-src="img/tuner-fft.jpg" data-cap="A windowed signal and its FFT."></li>
+              </ul>
+            </article>
+
+            <article class="card card--mini" tabindex="0" aria-labelledby="m4-t">
+              <div class="card__media"><img src="img/quadruped.jpg" alt="3D-printed quadruped robot with four-bar linkage legs" loading="lazy" width="973" height="890"></div>
+              <div class="card__body">
+                <p class="meta"><span>Columbia SHAPE</span><span>Aug 2023</span></p>
+                <h4 class="card__title" id="m4-t">Walking quadruped</h4>
+                <p class="card__summary">A four-legged robot with parallel four-bar linkage legs and an inverse-kinematics walking gait.</p>
+                <button class="card__more" type="button">Full run-down <span aria-hidden="true">+</span></button>
+              </div>
+              <div class="card__detail">
+                <p class="meta"><span>Quadruped</span><span>Full run-down</span></p>
+                <ul class="points points--tight">
+                  <li>CAD in SolidWorks, 3D printing &amp; assembly.</li>
+                  <li>Arduino embedded programming.</li>
+                  <li>Gait programming with inverse kinematics.</li>
+                  <li>Built in Columbia SHAPE's Advanced Robotics course.</li>
+                </ul>
+              </div>
+              <ul class="gallery" hidden>
+                <li data-src="img/quadruped.jpg" data-cap="The assembled quadruped."></li>
+                <li data-src="img/quadruped-leg.jpg" data-cap="Close-up of a four-bar linkage leg."></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STRENGTHS ================= -->
+    <section class="section section--tint" aria-labelledby="bring-h">
+      <svg class="doodle doodle--bring" viewBox="0 0 500 500" aria-hidden="true">
+        <path class="doodle__path" data-spiral="250,250,4.5,6,150"/>
+      </svg>
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num">02</p>
+          <h2 id="bring-h">What I bring</h2>
+          <p class="section__note">From the bench to the field</p>
+        </header>
+        <ul class="strengths">
+          <li class="strength">
+            <svg class="strength__icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="10" y="10" width="20" height="20" rx="2"/><path d="M15 10V5M20 10V5M25 10V5M15 35v-5M20 35v-5M25 35v-5M10 15H5M10 20H5M10 25H5M35 15h-5M35 20h-5M35 25h-5"/><circle cx="20" cy="20" r="3"/></svg>
+            <h3>Board design &amp; bring-up</h3>
+            <p>Schematic to layout to first power-on. Dense 4-layer boards, signal integrity, and the patience to debug, rework and reflow until the hardware behaves.</p>
+            <p class="strength__proof">MPLab · DroneNet · BotBlox PCBAs</p>
+          </li>
+          <li class="strength">
+            <svg class="strength__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32a17 17 0 0 1 0-24"/><path d="M13 27a10 10 0 0 1 0-14"/><circle cx="19" cy="20" r="2.5"/><path d="M24 20h12M30 14l6 6-6 6"/></svg>
+            <h3>Sensing &amp; characterization</h3>
+            <p>Designing the experiment, not just running it — radar, stereo vision and LiDAR, measured across configurations and written up so other people can use the results.</p>
+            <p class="strength__proof">mmWave radar · LiDAR on Spot</p>
+          </li>
+          <li class="strength">
+            <svg class="strength__icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="9" cy="9" r="5"/><circle cx="31" cy="9" r="5"/><circle cx="9" cy="31" r="5"/><circle cx="31" cy="31" r="5"/><path d="M13 13l14 14M27 13L13 27"/><rect x="16" y="16" width="8" height="8" rx="1.5"/></svg>
+            <h3>Autonomy &amp; integration</h3>
+            <p>Getting sensors, compute and controllers to agree — ROS&nbsp;2, PX4, Jetson, BlueOS, odometry and AprilTags — and building checks that catch faults before takeoff.</p>
+            <p class="strength__proof">DroneHacks · AQUAS · FTC</p>
+          </li>
+          <li class="strength">
+            <svg class="strength__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30V12a3 3 0 0 1 3-3h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H14l-8 6z"/><path d="M12 16h16M12 21h10"/></svg>
+            <h3>Leading &amp; documenting</h3>
+            <p>Co-leading a ~50-person team now, four years as an FTC captain before that. I write docs people use — BotBlox's radar docs, and the portfolio that won my FTC team the Think Award.</p>
+            <p class="strength__proof">AQUAS · FTC · BotBlox docs</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num">03</p>
+          <h2 id="about-h">About</h2>
+          <p class="section__note">The person behind the boards</p>
+        </header>
+
+        <div class="about">
+          <figure class="about__photo">
+            <img src="img/headshot.jpg" alt="Portrait of Shining Wang" width="800" height="800" loading="lazy">
+            <svg class="doodle doodle--photo" viewBox="0 0 300 300" aria-hidden="true">
+              <path class="doodle__path" data-loopy="10,250,290,40,4,20,30"/>
+            </svg>
+          </figure>
+
+          <div class="about__text">
+            <p class="about__lead">
+              I'm a second-year electrical engineering student at Columbia, originally from Livingston, New Jersey.
+              I like work that crosses the line between the board and the system — getting a PCB to power up,
+              then figuring out why the drone it's riding on just reset its heading.
+            </p>
+            <p>
+              I specialize in <strong>hardware for autonomous systems</strong>: designing and bringing up PCBs,
+              characterizing sensors, and integrating them into robots that have to work in the real world.
+              Outside the lab I'm into engineering education, music, and drawing comics about university life.
+            </p>
+            <dl class="facts">
+              <div><dt>Education</dt><dd>B.S. Electrical Engineering, Columbia SEAS — expected May 2029 · GPA 3.94</dd></div>
+              <div><dt>Coursework</dt><dd>Circuit Analysis · Signals &amp; Systems · Linear Algebra · Differential Equations · E&amp;M</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <h3 class="sub">Experience</h3>
+        <div class="exp">
+          <p class="exp__label"><span class="pulse" aria-hidden="true"></span>Current — all three, in parallel</p>
+          <ol class="exp__now">
+            <li class="role">
+              <div class="role__top"><span class="role__when">Nov 2025 — Present</span><span class="role__badge">Now</span></div>
+              <h4 class="role__title">Hardware Engineering Intern</h4>
+              <p class="role__org">BotBlox, Inc. · Brooklyn, NY</p>
+              <p class="role__desc">Board redesign, bring-up and validation — including a 90&nbsp;W PoE board and a 20-board production batch recovered for shipment — plus 77&nbsp;GHz radar characterization and docs.</p>
+            </li>
+            <li class="role">
+              <div class="role__top"><span class="role__when">Oct 2026 — Present</span><span class="role__badge">Now</span></div>
+              <h4 class="role__title">Undergraduate Research Assistant + PCB Designer</h4>
+              <p class="role__org">Columbia MPLab</p>
+              <p class="role__desc">Designing a cryogenic-ready 4-layer TI C2000 test board in KiCad, with configurable jumpers and test procedures for cold-start, clock and PWM timing.</p>
+            </li>
+            <li class="role">
+              <div class="role__top"><span class="role__when">Nov 2025 — Present</span><span class="role__badge">Now</span></div>
+              <h4 class="role__title">AQUAS Project Co-Lead</h4>
+              <p class="role__org">Columbia University Robotics Club</p>
+              <p class="role__desc">Co-Lead since May 2026, after six months as Hardware Lead. Lead the water-sampling and dispersal subsystems and run design reviews across subteams.</p>
+            </li>
+          </ol>
+
+          <p class="exp__label exp__label--past">Previously</p>
+          <ol class="exp__past">
+            <li class="past">
+              <span class="past__when">May — Jun 2025</span>
+              <div><h4 class="past__title">Intern <span>· Code Ninjas</span></h4>
+              <p class="past__desc">Designed 4 weeks of intro CS/robotics curriculum, which launched a new Girl Scout badge program.</p></div>
+            </li>
+            <li class="past">
+              <span class="past__when">Sep 2021 — May 2025</span>
+              <div><h4 class="past__title">Captain + Programming Lead <span>· Emerald Knights Robotics, FTC #10582</span></h4>
+              <p class="past__desc">Led the team and its autonomous programming; 2024 FTC Dean's List Semifinalist.</p></div>
+            </li>
+            <li class="past">
+              <span class="past__when">Jul 2024</span>
+              <div><h4 class="past__title">Student Researcher <span>· NJ Governor's School of Engineering &amp; Technology</span></h4>
+              <p class="past__desc">LiDAR SLAM configuration research on Boston Dynamics' Spot — published in IEEE Xplore.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <h3 class="sub">Toolkit</h3>
+        <dl class="toolkit">
+          <div><dt>Hardware</dt><dd><span>KiCad</span><span>Altium</span><span>PCB layout</span><span>Board bring-up</span><span>Oscilloscope / DMM</span><span>Soldering &amp; rework</span></dd></div>
+          <div><dt>Embedded</dt><dd><span>ESP32</span><span>Arduino</span><span>Raspberry Pi</span><span>NVIDIA Jetson</span><span>UART</span><span>JTAG</span><span>Ethernet (RMII)</span></dd></div>
+          <div><dt>Software</dt><dd><span>Python</span><span>ROS 2</span><span>PX4</span><span>Open3D</span><span>PyTorch</span><span>Linux</span><span>Docker</span><span>Bash</span><span>Git</span><span>Java</span></dd></div>
+          <div><dt>CAD / Sim</dt><dd><span>LTspice</span><span>Fusion 360</span><span>SolidWorks</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= COMICS ================= -->
+    <section class="section section--comics" id="comics" aria-labelledby="comics-h">
+      <svg class="doodle doodle--comics" viewBox="0 0 1400 300" aria-hidden="true">
+        <path class="doodle__path" data-loopy="-30,230,1430,120,7,54,60"/>
+      </svg>
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num">04</p>
+          <h2 id="comics-h">Off the clock</h2>
+          <p class="section__note">Comics · music · teaching</p>
+        </header>
+
+        <div class="comics">
+          <div class="comics__copy">
+            <p class="comics__kicker">Columbia Chronicles</p>
+            <p class="comics__lead">I draw comics about university life, work life, and the funny bits in between.</p>
+            <p class="comics__body">Engineering is serious work — I try not to take myself too seriously while doing it.</p>
+            <div class="note note--comics" aria-hidden="true"><span>yes, I draw too!</span></div>
+            <a class="btn btn--solid" href="https://www.instagram.com/cosmikolor/" target="_blank" rel="noopener">Read Columbia Chronicles on Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <!-- Drop comic images into img/ as comic-1.jpg, comic-2.jpg, comic-3.jpg — the tiles fill in automatically -->
+          <div class="comics__strip">
+            <figure class="panel"><img src="img/comic-1.jpg" alt="Comic: me holding a radar test rig, very confused — shining's magic box of radar" loading="lazy" width="486" height="628"><figcaption class="panel__cap">“shining's magic box of radar”</figcaption></figure>
+            <figure class="panel"><img src="img/comic-2.jpg" alt="Comic: me pressing a soap dispenser too hard and spraying soap on my clothes" loading="lazy" width="640" height="650"><figcaption class="panel__cap">soap dispenser: 1, me: 0</figcaption></figure>
+            <figure class="panel"><img src="img/comic-3.jpg" alt="Comic: me taking an exam on a tiny auditorium fold-out desk" loading="lazy" width="518" height="670"><figcaption class="panel__cap">exams on auditorium desks</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <svg class="doodle doodle--contact" viewBox="0 0 1400 420" aria-hidden="true">
+        <path class="doodle__path" data-loopy="-40,90,1440,360,8,52,-70"/>
+      </svg>
+      <div class="wrap">
+        <p class="section__num">05 · Contact</p>
+        <h2 id="contact-h" class="contact__big">Have a board to bring up or a sensor to make sense of?</h2>
+        <a class="contact__mail" href="mailto:shiningwang06@gmail.com">shiningwang06@gmail.com <span aria-hidden="true">→</span></a>
+
+        <ul class="contact__links">
+          <li><a href="https://www.linkedin.com/in/shining-wang-015459281/" target="_blank" rel="noopener"><span class="contact__k">LinkedIn</span><span>in/shining-wang</span></a></li>
+          <li><a href="https://github.com/cosmikolor" target="_blank" rel="noopener"><span class="contact__k">GitHub</span><span>github.com/cosmikolor</span></a></li>
+          <li><a href="https://www.instagram.com/cosmikolor/" target="_blank" rel="noopener"><span class="contact__k">Comics · Instagram</span><span>@cosmikolor</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <span>© <span id="year">2026</span> Shining Wang · designed &amp; doodled by hand</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Expanded project view (filled from the card that was opened) -->
+  <dialog class="modal" aria-labelledby="modal-t">
+    <div class="modal__inner">
+      <header class="modal__head">
+        <div>
+          <p class="meta modal__meta"></p>
+          <h3 class="modal__title" id="modal-t"></h3>
+        </div>
+        <button class="modal__close" type="button" aria-label="Close">×</button>
+      </header>
+      <div class="modal__body">
+        <div class="modal__text"></div>
+        <div class="modal__gallery"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
